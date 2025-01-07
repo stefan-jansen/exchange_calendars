@@ -22,6 +22,7 @@ from pandas.tseries.holiday import (
     USPresidentsDay,
     USThanksgivingDay,
 )
+from pytz import timezone
 
 from .exchange_calendar import HolidayCalendar, ExchangeCalendar
 from .us_holidays import (
@@ -60,6 +61,10 @@ class CMESExchangeCalendar(ExchangeCalendar):
     open_times = ((None, time(17)),)
 
     close_times = ((None, time(17)),)
+
+    break_start_times = ((None, time(16, 0)),)
+
+    break_end_times = ((None, time(17, 0)),)
 
     @property
     def open_offset(self):
