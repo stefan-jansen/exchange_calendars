@@ -14,6 +14,7 @@
 # limitations under the License.
 
 from datetime import time
+from zoneinfo import ZoneInfo
 
 from pandas.tseries.holiday import (
     GoodFriday,
@@ -55,11 +56,15 @@ class CMESExchangeCalendar(ExchangeCalendar):
 
     name = "CMES"
 
-    tz = timezone("America/Chicago")
+    tz = ZoneInfo("America/Chicago")
 
     open_times = ((None, time(17)),)
 
     close_times = ((None, time(17)),)
+
+    break_start_times = ((None, time(16, 0)),)
+
+    break_end_times = ((None, time(17, 0)),)
 
     @property
     def open_offset(self):
