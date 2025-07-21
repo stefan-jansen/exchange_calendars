@@ -22,7 +22,6 @@ from pandas.tseries.holiday import (
     USPresidentsDay,
     USThanksgivingDay,
 )
-from pytz import timezone
 
 from .exchange_calendar import HolidayCalendar, ExchangeCalendar
 from .us_holidays import (
