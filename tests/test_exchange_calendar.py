@@ -1991,7 +1991,14 @@ class ExchangeCalendarTestBase:
             "late_opens",
             "early_closes",
         ]:
-            if getattr(cls, fixture) != getattr(ExchangeCalendarTestBase, fixture):
+            cls_attr = getattr(cls, fixture)
+            base_attr = getattr(ExchangeCalendarTestBase, fixture)
+            
+            # For pytest fixtures, compare the wrapped functions
+            if hasattr(cls_attr, '__wrapped__') and hasattr(base_attr, '__wrapped__'):
+                if cls_attr.__wrapped__ is not base_attr.__wrapped__:
+                    raise RuntimeError(f"fixture '{fixture}' should not be overriden!")
+            elif cls_attr != base_attr:
                 raise RuntimeError(f"fixture '{fixture}' should not be overriden!")
 
     # Base class fixtures

@@ -39,4 +39,4 @@ npm run typecheck
 - **Cleanup**: Remove all temporary scripts and files after completing work
 
 ## Known Issues
-- Multiple calendars have `test_testbase_integrity` failures (appears to be a test framework issue)
+- ~~Multiple calendars have `test_testbase_integrity` failures~~ - Fixed 2025-07-21
