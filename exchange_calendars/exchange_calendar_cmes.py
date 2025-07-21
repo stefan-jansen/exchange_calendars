@@ -59,11 +59,7 @@ class CMESExchangeCalendar(ExchangeCalendar):
 
     open_times = ((None, time(17)),)
 
-    close_times = ((None, time(17)),)
-
-    break_start_times = ((None, time(16, 0)),)
-
-    break_end_times = ((None, time(17, 0)),)
+    close_times = ((None, time(16)),)
 
     @property
     def open_offset(self):
