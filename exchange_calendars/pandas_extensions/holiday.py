@@ -2,17 +2,13 @@
 
 import warnings
 
+from pandas import DatetimeIndex, Series, Timestamp
+from pandas.errors import PerformanceWarning
 from pandas.tseries.holiday import (
-    Holiday as PandasHoliday,
     AbstractHolidayCalendar as PandasAbstractHolidayCalendar,
 )
+from pandas.tseries.holiday import Holiday as PandasHoliday
 from pandas.tseries.offsets import BaseOffset
-from pandas import (
-    DatetimeIndex,
-    Series,
-    Timestamp,
-)
-from pandas.errors import PerformanceWarning
 
 from .offsets import _is_normalized
 

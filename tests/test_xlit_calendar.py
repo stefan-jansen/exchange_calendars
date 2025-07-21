@@ -1,4 +1,5 @@
 import pytest
+
 from exchange_calendars.exchange_calendar_xlit import XLITExchangeCalendar
 
 

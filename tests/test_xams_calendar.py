@@ -1,6 +1,7 @@
 import pytest
 
 from exchange_calendars.exchange_calendar_xams import XAMSExchangeCalendar
+
 from .test_exchange_calendar import EuronextCalendarTestBase
 
 

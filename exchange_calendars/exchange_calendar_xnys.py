@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 from pandas import DatetimeIndex
 from pandas.tseries.holiday import GoodFriday, USLaborDay
 
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 from .us_holidays import (
     August45VictoryOverJapan,
     Christmas,
@@ -49,12 +49,12 @@ from .us_holidays import (
     USElectionDay1968to1980,
     USIndependenceDay,
     USIndependenceDayBefore1954,
+    USJuneteenth,
     USLincolnsBirthDayBefore1954,
     USMartinLutherKingJrAfter1998,
     USMemorialDay,
     USMemorialDay1964to1969,
     USMemorialDayBefore1964,
-    USJuneteenth,
     USNationalDaysofMourning,
     USNewYearsDay,
     USPresidentsDay,

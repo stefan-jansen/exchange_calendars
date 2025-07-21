@@ -10,7 +10,7 @@ from .common_holidays import (
     new_years_day,
     orthodox_easter,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 NewYearsDay = new_years_day()
 

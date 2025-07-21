@@ -1,17 +1,17 @@
 """Tests for calendar_helpers module."""
 
-from collections import abc
 import datetime
-from datetime import time
 import itertools
 import operator
 import re
+from collections import abc
+from datetime import time
 from zoneinfo import ZoneInfo
 
 import numpy as np
 import pandas as pd
 import pytest
-from hypothesis import assume, given, settings, HealthCheck
+from hypothesis import HealthCheck, assume, given, settings
 from hypothesis import strategies as st
 from pandas.testing import assert_index_equal
 

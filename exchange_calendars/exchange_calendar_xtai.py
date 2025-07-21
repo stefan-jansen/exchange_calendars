@@ -18,6 +18,7 @@ from functools import partial
 from itertools import chain
 from typing import Callable
 from zoneinfo import ZoneInfo
+
 import pandas as pd
 from pandas.tseries.holiday import (
     Holiday,

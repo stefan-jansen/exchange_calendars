@@ -24,11 +24,11 @@ where:
 """
 
 import os
-import sys
 import pathlib
-import tzdata
+import sys
 
 import pandas as pd
+import tzdata
 
 from exchange_calendars import get_calendar
 

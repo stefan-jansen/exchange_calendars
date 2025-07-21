@@ -1,20 +1,20 @@
 """
 Tests for ExchangeCalendarDispatcher.
 """
-from unittest import TestCase
 import re
+from unittest import TestCase
 
 import pandas as pd
 import pytest
 
 from exchange_calendars import ExchangeCalendar
 from exchange_calendars.calendar_utils import ExchangeCalendarDispatcher
-from exchange_calendars.exchange_calendar_iepa import IEPAExchangeCalendar
 from exchange_calendars.errors import (
     CalendarNameCollision,
     CyclicCalendarAlias,
     InvalidCalendarName,
 )
+from exchange_calendars.exchange_calendar_iepa import IEPAExchangeCalendar
 
 
 class CalendarDispatcherTestCase(TestCase):

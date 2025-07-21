@@ -3,16 +3,15 @@ from zoneinfo import ZoneInfo
 
 from pandas.tseries.holiday import EasterMonday, GoodFriday
 
-from .exchange_calendar import WEEKDAYS, HolidayCalendar, ExchangeCalendar
-
 from .common_holidays import (
-    new_years_eve,
-    new_years_day,
-    european_labour_day,
+    boxing_day,
     christmas,
     christmas_eve,
-    boxing_day,
+    european_labour_day,
+    new_years_day,
+    new_years_eve,
 )
+from .exchange_calendar import WEEKDAYS, ExchangeCalendar, HolidayCalendar
 
 NewYearsEve = new_years_eve(days_of_week=WEEKDAYS)
 NewYearsDay = new_years_day()

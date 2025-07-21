@@ -197,6 +197,35 @@ You'll find the workflow to modify an existing calendar [here](.github/pull_requ
 
 See the [minutes tutorial](docs/tutorials/minutes.ipynb) for a detailed explanation of which minutes an exchange is considered open over. If you previously used `trading_calendars`, or `exchange_calendars` prior to release 3.4, then this is the place to look for answers to questions of how the definition of trading minutes has changed over time (and is now stable and flexible!).
 
+## Contributing
+
+### Development Setup
+
+This project uses [pre-commit](https://pre-commit.com/) to ensure code quality checks are run before commits. This helps catch issues early and ensures consistency with the CI/CD pipeline.
+
+To set up pre-commit hooks:
+
+```bash
+# Install pre-commit (if not already installed)
+pip install pre-commit
+
+# Install the git hook scripts
+pre-commit install
+
+# (Optional) Run against all files to check current status
+pre-commit run --all-files
+```
+
+The pre-commit configuration includes:
+- **flake8**: Python code linting
+- **isort**: Import sorting
+- **trailing-whitespace**: Remove trailing whitespace
+- **end-of-file-fixer**: Ensure files end with a newline
+- **check-yaml**: Validate YAML files
+- **check-added-large-files**: Prevent large files from being committed
+
+These checks will automatically run on staged files when you commit. If any issues are found, the commit will be aborted and the issues will need to be fixed before committing.
+
 ## Calendars
 
 | Exchange                        | ISO Code | Country        | Version Added | Exchange Website (English)                                   |

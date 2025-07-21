@@ -1,7 +1,8 @@
-import pytest
 import pandas as pd
+import pytest
 
 from exchange_calendars.exchange_calendar_xhkg import XHKGExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 from .test_utils import T
 

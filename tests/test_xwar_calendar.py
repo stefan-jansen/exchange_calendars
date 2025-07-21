@@ -1,6 +1,7 @@
 import pytest
 
 from exchange_calendars.exchange_calendar_xwar import XWARExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 
 

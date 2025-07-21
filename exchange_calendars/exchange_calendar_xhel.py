@@ -29,7 +29,7 @@ from .common_holidays import (
     new_years_day,
     new_years_eve,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 NewYearsDay = new_years_day()
 

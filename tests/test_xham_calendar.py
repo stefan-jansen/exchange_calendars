@@ -1,7 +1,8 @@
-import pytest
 import pandas as pd
+import pytest
 
 from exchange_calendars.exchange_calendar_xham import XHAMExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 
 

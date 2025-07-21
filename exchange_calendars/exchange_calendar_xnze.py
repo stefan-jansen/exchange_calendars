@@ -34,7 +34,7 @@ from pandas.tseries.holiday import (
 )
 
 from .common_holidays import anzac_day, boxing_day, christmas, new_years_day
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 # Prior to 2015, Waitangi Day and Anzac Day are not "Mondayized",
 # that is, if they occur on the weekend, there is no make-up.

@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 
+from .exchange_calendar import SUNDAY, ExchangeCalendar, HolidayCalendar
 from .tase_holidays import (
     FastDay,
     IndependenceDay,
@@ -27,17 +28,12 @@ from .tase_holidays import (
     NewYearsEve,
     Passover,
     Passover2,
+    Passover2Eve,
+    PassoverEve,
     PassoverInterimDay1,
     PassoverInterimDay2,
     PassoverInterimDay3,
     PassoverInterimDay4,
-    SukkothInterimDay1,
-    SukkothInterimDay2,
-    SukkothInterimDay3,
-    SukkothInterimDay4,
-    SukkothInterimDay5,
-    Passover2Eve,
-    PassoverEve,
     Pentecost,
     PentecostEve,
     Purim,
@@ -45,10 +41,14 @@ from .tase_holidays import (
     SimchatTorahEve,
     Sukkoth,
     SukkothEve,
+    SukkothInterimDay1,
+    SukkothInterimDay2,
+    SukkothInterimDay3,
+    SukkothInterimDay4,
+    SukkothInterimDay5,
     YomKippur,
     YomKippurEve,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar, SUNDAY
 
 # All holidays are defined as ad-hoc holidays for each year since there is
 # currently no support for Hebrew calendar holiday rules in pandas.

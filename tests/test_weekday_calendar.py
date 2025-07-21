@@ -1,9 +1,10 @@
-import pytest
 import pandas as pd
 import pandas.testing as tm
+import pytest
 
 from exchange_calendars.calendar_helpers import UTC
 from exchange_calendars.weekday_calendar import WeekdayCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 
 

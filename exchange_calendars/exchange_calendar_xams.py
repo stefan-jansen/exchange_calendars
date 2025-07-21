@@ -28,7 +28,7 @@ from .common_holidays import (
     new_years_eve,
     whit_monday,
 )
-from .exchange_calendar import WEEKDAYS, HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import WEEKDAYS, ExchangeCalendar, HolidayCalendar
 
 NewYearsDay = new_years_day()
 

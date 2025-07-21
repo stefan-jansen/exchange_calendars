@@ -30,7 +30,7 @@ from .common_holidays import (
     new_years_eve,
     saint_peter_and_saint_paul_day,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 ####################
 # Regular Holidays #

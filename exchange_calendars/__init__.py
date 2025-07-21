@@ -14,16 +14,16 @@
 # limitations under the License.
 
 from .calendar_utils import (
+    aliases_to_names,
     clear_calendars,
     deregister_calendar,
     get_calendar,
     get_calendar_names,
+    names_to_aliases,
     register_calendar,
     register_calendar_alias,
     register_calendar_type,
     resolve_alias,
-    names_to_aliases,
-    aliases_to_names,
 )
 from .exchange_calendar import ExchangeCalendar
 

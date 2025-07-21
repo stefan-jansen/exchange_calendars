@@ -4,8 +4,8 @@ import pandas as pd
 from pandas.tseries.holiday import Holiday, sunday_to_monday
 
 from .common_holidays import christmas, european_labour_day, new_years_day
-from .lunisolar_holidays import chinese_lunar_new_year_dates
 from .exchange_calendar import WEEKENDS
+from .lunisolar_holidays import chinese_lunar_new_year_dates
 
 # In Malaysia, Nuzul Al'Quran is the 17th day of Ramadan
 #   Starts 2014

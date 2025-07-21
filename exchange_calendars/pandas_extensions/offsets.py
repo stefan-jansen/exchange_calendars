@@ -3,12 +3,11 @@
 
 from datetime import datetime, timedelta
 
-import toolz
 import numpy as np
 import pandas as pd
-
-from pandas.tseries.offsets import CustomBusinessDay
+import toolz
 from pandas._libs.tslibs.offsets import apply_wraps
+from pandas.tseries.offsets import CustomBusinessDay
 
 
 class CompositeCustomBusinessDay(CustomBusinessDay):

@@ -1,6 +1,7 @@
 import os
-import requests
+
 import pandas as pd
+import requests
 
 # Precomputed/adhoc KRX holidays can be checked here
 # http://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp

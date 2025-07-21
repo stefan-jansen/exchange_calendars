@@ -21,7 +21,7 @@ import pandas as pd
 from pandas.tseries.holiday import Holiday
 
 from .common_holidays import european_labour_day
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 
 class XKARExchangeCalendar(ExchangeCalendar):

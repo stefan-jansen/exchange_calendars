@@ -1,8 +1,8 @@
-import pytest
 import pandas as pd
+import pytest
 
-from exchange_calendars.exchange_calendar_xtks import XTKSExchangeCalendar
 from exchange_calendars.exchange_calendar import SUNDAY, WEDNESDAY
+from exchange_calendars.exchange_calendar_xtks import XTKSExchangeCalendar
 from exchange_calendars.xtks_holidays import (
     AutumnalEquinoxes,
     ChildrensDay,
@@ -12,6 +12,7 @@ from exchange_calendars.xtks_holidays import (
     GreeneryDay2007Onwards,
     RespectForTheAgedDay2003Onwards,
 )
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 from .test_utils import T
 

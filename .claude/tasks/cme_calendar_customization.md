@@ -40,7 +40,7 @@ Modified `tests/test_cmes_calendar.py`:
 
 ### Files Modified
 1. `exchange_calendars/exchange_calendar_cmes.py`
-2. `tests/resources/cmes.csv` 
+2. `tests/resources/cmes.csv`
 3. `tests/test_cmes_calendar.py`
 
 ### Additional Fixes Applied

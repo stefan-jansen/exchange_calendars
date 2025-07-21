@@ -35,7 +35,7 @@ from .common_holidays import (
     new_years_day,
     new_years_eve,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 # Used for "first Monday on or after date"
 next_monday_offset = DateOffset(weekday=MO(1))

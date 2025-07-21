@@ -10,7 +10,6 @@ from pandas.tseries.holiday import (
     USThanksgivingDay,
 )
 
-from .exchange_calendar import ExchangeCalendar
 from exchange_calendars.exchange_calendar import HolidayCalendar
 from exchange_calendars.us_holidays import (
     Christmas,
@@ -20,6 +19,8 @@ from exchange_calendars.us_holidays import (
     USNationalDaysofMourning,
     USNewYearsDay,
 )
+
+from .exchange_calendar import ExchangeCalendar
 
 
 class IEPAExchangeCalendar(ExchangeCalendar):

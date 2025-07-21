@@ -36,7 +36,7 @@ from .common_holidays import (
     weekend_boxing_day,
     weekend_christmas,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 NewYearsDay = new_years_day(observance=weekend_to_monday)
 

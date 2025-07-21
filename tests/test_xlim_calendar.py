@@ -1,6 +1,7 @@
 import pytest
 
 from exchange_calendars.exchange_calendar_xlim import XLIMExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 
 

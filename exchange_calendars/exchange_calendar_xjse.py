@@ -21,7 +21,7 @@ from pandas.tseries.holiday import Easter, GoodFriday, Holiday, sunday_to_monday
 from pandas.tseries.offsets import Day
 
 from .common_holidays import new_years_day
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 
 class XJSEExchangeCalendar(ExchangeCalendar):

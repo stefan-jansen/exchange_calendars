@@ -10,13 +10,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-from collections import abc
-from datetime import time
 import functools
 import itertools
 import pathlib
 import re
 import typing
+from collections import abc
+from datetime import time
 from typing import Literal
 from zoneinfo import ZoneInfo
 
@@ -1993,7 +1993,7 @@ class ExchangeCalendarTestBase:
         ]:
             cls_attr = getattr(cls, fixture)
             base_attr = getattr(ExchangeCalendarTestBase, fixture)
-            
+
             # For pytest fixtures, compare the wrapped functions
             if hasattr(cls_attr, '__wrapped__') and hasattr(base_attr, '__wrapped__'):
                 if cls_attr.__wrapped__ is not base_attr.__wrapped__:

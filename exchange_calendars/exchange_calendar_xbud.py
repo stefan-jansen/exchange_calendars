@@ -29,8 +29,7 @@ from .common_holidays import (
     new_years_eve,
     whit_monday,
 )
-from .exchange_calendar import THURSDAY, TUESDAY, HolidayCalendar, ExchangeCalendar
-
+from .exchange_calendar import THURSDAY, TUESDAY, ExchangeCalendar, HolidayCalendar
 
 ONE_DAY = datetime.timedelta(1)
 

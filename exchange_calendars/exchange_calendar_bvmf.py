@@ -17,16 +17,10 @@ from datetime import time
 from zoneinfo import ZoneInfo
 
 import pandas as pd
-from pandas.tseries.holiday import (
-    Day,
-    Easter,
-    GoodFriday,
-    Holiday,
-    previous_friday,
-)
+from pandas.tseries.holiday import Day, Easter, GoodFriday, Holiday, previous_friday
 
 from .common_holidays import corpus_christi
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 # Universal Confraternization (new years day)
 ConfUniversal = Holiday(

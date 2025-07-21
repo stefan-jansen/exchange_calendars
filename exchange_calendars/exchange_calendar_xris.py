@@ -2,12 +2,7 @@ from datetime import time
 from zoneinfo import ZoneInfo
 
 import pandas as pd
-from pandas.tseries.holiday import (
-    Holiday,
-    next_monday,
-    EasterMonday,
-    GoodFriday,
-)
+from pandas.tseries.holiday import EasterMonday, GoodFriday, Holiday, next_monday
 
 from .common_holidays import (
     ascension_day,
@@ -17,7 +12,7 @@ from .common_holidays import (
     new_years_day,
     new_years_eve,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 NewYearsDay = new_years_day()
 LabourDay = european_labour_day()

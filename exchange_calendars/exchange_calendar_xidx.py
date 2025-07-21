@@ -21,8 +21,8 @@ import pandas as pd
 from pandas.tseries.holiday import GoodFriday, Holiday
 
 from .common_holidays import ascension_day, christmas, new_years_day, new_years_eve
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 from .lunisolar_holidays import chinese_lunar_new_year_dates
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
 
 
 class XIDXExchangeCalendar(ExchangeCalendar):

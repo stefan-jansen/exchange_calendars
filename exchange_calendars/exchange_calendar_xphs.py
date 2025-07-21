@@ -26,13 +26,13 @@ from .common_holidays import (
     christmas,
     christmas_eve,
     european_labour_day,
-    maundy_thursday,
     immaculate_conception,
+    maundy_thursday,
     new_years_day,
     new_years_eve,
 )
+from .exchange_calendar import FRIDAY, ExchangeCalendar, HolidayCalendar
 from .lunisolar_holidays import chinese_lunar_new_year_dates
-from .exchange_calendar import FRIDAY, HolidayCalendar, ExchangeCalendar
 
 
 def only_friday(dt: datetime.datetime) -> datetime.datetime | None:

@@ -2,6 +2,7 @@ import pandas as pd
 import pytest
 
 from exchange_calendars.exchange_calendar_xtae import XTAEExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 
 

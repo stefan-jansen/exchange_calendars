@@ -9,19 +9,20 @@ from pandas.tseries.holiday import (
     USThanksgivingDay,
 )
 
-from .exchange_calendar import ExchangeCalendar
 from exchange_calendars.exchange_calendar import HolidayCalendar
 from exchange_calendars.us_holidays import (
     Christmas,
     HurricaneSandyClosings,
     USBlackFridayInOrAfter1993,
     USIndependenceDay,
+    USJuneteenth,
     USMartinLutherKingJrAfter1998,
     USMemorialDay,
     USNationalDaysofMourning,
     USNewYearsDay,
-    USJuneteenth,
 )
+
+from .exchange_calendar import ExchangeCalendar
 
 
 class XCBFExchangeCalendar(ExchangeCalendar):

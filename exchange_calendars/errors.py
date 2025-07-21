@@ -16,6 +16,7 @@
 from __future__ import annotations
 
 import typing
+
 import pandas as pd
 
 if typing.TYPE_CHECKING:

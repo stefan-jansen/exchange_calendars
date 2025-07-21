@@ -31,7 +31,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "WebServerToolWindowFactoryState": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "fork__update",
     "last_opened_file_path": "/home/stefan/clients/wyden/exchange_calendars",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -61,6 +61,7 @@
       <workItem from="1732199413849" duration="1696000" />
       <workItem from="1736278607271" duration="1103000" />
       <workItem from="1753117953886" duration="332000" />
+      <workItem from="1753120459113" duration="3281000" />
     </task>
     <servers />
   </component>

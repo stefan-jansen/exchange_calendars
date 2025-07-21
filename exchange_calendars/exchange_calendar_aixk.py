@@ -1,24 +1,12 @@
-from datetime import (
-    time,
-    datetime,
-    timedelta,
-)
+from datetime import datetime, time, timedelta
 from itertools import chain
 from zoneinfo import ZoneInfo
 
 import pandas as pd
-from pandas.tseries.holiday import (
-    Holiday,
-    next_monday,
-    nearest_workday,
-    next_workday,
-)
+from pandas.tseries.holiday import Holiday, nearest_workday, next_monday, next_workday
 
-from .common_holidays import new_years_day, eid_al_adha_first_day
-from .exchange_calendar import (
-    HolidayCalendar,
-    ExchangeCalendar,
-)
+from .common_holidays import eid_al_adha_first_day, new_years_day
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 
 def weekend_plus_two_days(dt: datetime) -> datetime:

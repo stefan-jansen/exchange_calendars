@@ -17,7 +17,7 @@ from datetime import time
 from itertools import chain
 from zoneinfo import ZoneInfo
 
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 from .xbkk_holidays import (
     ChakriMemorialDay,
     ChulalongkornDay,

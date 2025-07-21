@@ -1,8 +1,8 @@
+import pandas as pd
 import pytest
 
-import pandas as pd
-
 from exchange_calendars.exchange_calendar_xjse import XJSEExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 
 

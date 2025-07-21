@@ -30,7 +30,7 @@ from .common_holidays import (
     new_years_day,
     new_years_eve,
 )
-from .exchange_calendar import WEEKDAYS, HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import WEEKDAYS, ExchangeCalendar, HolidayCalendar
 
 NewYearsDay = new_years_day()
 

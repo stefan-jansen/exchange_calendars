@@ -23,7 +23,7 @@ from pandas.tseries.holiday import (
     USThanksgivingDay,
 )
 
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 from .us_holidays import (
     Christmas,
     ChristmasEveBefore1993,

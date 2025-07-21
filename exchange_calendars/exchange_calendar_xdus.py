@@ -15,7 +15,7 @@ from .common_holidays import (
     new_years_eve,
     whit_monday,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 # Regular Holidays
 # ----------------

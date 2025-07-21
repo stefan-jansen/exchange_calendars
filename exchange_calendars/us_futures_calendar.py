@@ -9,7 +9,6 @@ from exchange_calendars.calendar_helpers import UTC
 from exchange_calendars.exchange_calendar import ExchangeCalendar, HolidayCalendar
 from exchange_calendars.us_holidays import Christmas, USNewYearsDay
 
-
 # Number of hours of offset between the open and close times dictated by this
 # calendar versus the 6:31am to 5:00pm times over which we want to simulate
 # futures algos.

@@ -1,7 +1,8 @@
 from datetime import time
 
-from .exchange_calendar import ExchangeCalendar
 from exchange_calendars.calendar_helpers import UTC
+
+from .exchange_calendar import ExchangeCalendar
 
 
 class AlwaysOpenCalendar(ExchangeCalendar):

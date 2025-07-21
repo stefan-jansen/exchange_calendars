@@ -40,8 +40,8 @@ from .exchange_calendar import (
     TUESDAY,
     WEDNESDAY,
     WEEKDAYS,
-    HolidayCalendar,
     ExchangeCalendar,
+    HolidayCalendar,
 )
 
 

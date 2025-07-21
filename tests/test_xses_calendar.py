@@ -1,6 +1,7 @@
 import pytest
 
 from exchange_calendars.exchange_calendar_xses import XSESExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 from .test_utils import T
 

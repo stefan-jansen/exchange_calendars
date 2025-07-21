@@ -31,7 +31,7 @@ from .common_holidays import (
     new_years_day,
     new_years_eve,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 
 def not_2004(dt: datetime.datetime) -> datetime.datetime | None:

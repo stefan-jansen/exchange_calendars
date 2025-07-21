@@ -2,9 +2,9 @@ from datetime import time
 from itertools import chain
 from zoneinfo import ZoneInfo
 
+import numpy as np  # for concatenate
 import pandas as pd
 from pandas.tseries.holiday import Holiday
-import numpy as np  # for concatenate
 
 from exchange_calendars.exchange_calendar import ExchangeCalendar, HolidayCalendar
 

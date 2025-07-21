@@ -26,7 +26,7 @@ from .common_holidays import (
     maundy_thursday,
     new_years_day,
 )
-from .exchange_calendar import HolidayCalendar, ExchangeCalendar
+from .exchange_calendar import ExchangeCalendar, HolidayCalendar
 
 NewYearsDay = new_years_day()
 

@@ -24,8 +24,8 @@ from .exchange_calendar import (
     THURSDAY,
     TUESDAY,
     WEDNESDAY,
-    HolidayCalendar,
     ExchangeCalendar,
+    HolidayCalendar,
 )
 
 # New Year's Day

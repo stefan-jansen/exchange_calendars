@@ -1,6 +1,7 @@
 import pytest
 
 from exchange_calendars.exchange_calendar_xpra import XPRAExchangeCalendar
+
 from .test_exchange_calendar import ExchangeCalendarTestBase
 
 
